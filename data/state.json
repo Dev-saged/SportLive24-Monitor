@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site": "https://sport1live24.blogspot.com",
-  "last_run_utc": "2026-11-29T06:09:28+00:00",
+  "last_run_utc": "2026-11-29T15:31:06+00:00",
   "posts": {
     "https://sport1live24.blogspot.com/2018/11/blog-post_0.html": {
       "url": "https://sport1live24.blogspot.com/2018/11/blog-post_0.html",
@@ -1869,7 +1869,7 @@
         "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@e8686692eb6a0b87b208729b0a39538645cc3fa6/images/articles/afcon-2025-final-morocco-senegal-cover.jpg",
         "https://cdn.jsdelivr.net/gh/Dev-saged/bloger@e8686692eb6a0b87b208729b0a39538645cc3fa6/images/articles/afcon-2025-final-morocco-senegal-info.jpg"
       ],
-      "read_at_utc": "2026-11-29T06:08:26+00:00",
+      "read_at_utc": "2026-11-29T15:30:09+00:00",
       "read_status": "read",
       "first_seen_utc": "2026-11-15T19:27:19+00:00",
       "change_history": []
@@ -5524,6 +5524,16 @@
       "finished_at_utc": "2026-11-29T06:09:28+00:00",
       "discovered_count": 196,
       "checked_count": 65,
+      "new_count": 0,
+      "changed_old_count": 0,
+      "incomplete_count": 0,
+      "errors": []
+    },
+    {
+      "started_at_utc": "2026-11-29T15:29:50+00:00",
+      "finished_at_utc": "2026-11-29T15:31:06+00:00",
+      "discovered_count": 203,
+      "checked_count": 1,
       "new_count": 0,
       "changed_old_count": 0,
       "incomplete_count": 0,
