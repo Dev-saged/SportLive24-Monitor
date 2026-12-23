@@ -4,8 +4,8 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 13 ملفاً · 1046 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
-> الأكبر: monitor.py 322 · repomap.py 146 · apply-to-all-repos.yml 106 · build.yml 104 · new-project.yml 95 · unpack-zip.yml 79 · monitor.yml 48 · CLAUDE.md 44
+> 12 ملفاً · 1043 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> الأكبر: monitor.py 322 · repomap.py 151 · apply-to-all-repos.yml 106 · build.yml 104 · new-project.yml 95 · unpack-zip.yml 79 · monitor.yml 48 · CLAUDE.md 44
 
 ### ./
 - CLAUDE.md (44)
@@ -19,10 +19,8 @@
 - new-project.yml (95)
 - repomap.yml (41)
 - unpack-zip.yml (79)
-### data/
-- state.json (8)
 ### docs/
 - repo-map.md (17)
 ### tools/
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 <!-- repomap:auto:end -->
